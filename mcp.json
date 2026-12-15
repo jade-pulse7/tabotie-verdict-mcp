@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tabotie-verdict": {
+      "url": "https://highs-detection-velvet-bare.trycloudflare.com/mcp",
+      "transport": "http"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jade-pulse7/tabotie-verdict-mcp",
+  "title": "taBOTie Verdict",
+  "description": "Token and x402 due diligence for agents: honeypot/tax/mint/hidden-owner checks, liquidity and 24h volume, settlement proofs for Base transaction hashes, and per-call price statistics for the x402 market. Pay per call in USDC on Base via x402; no API key, and empty arguments return a worked example for free.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/jade-pulse7/tabotie-verdict-mcp",
+  "repository": {
+    "url": "https://github.com/jade-pulse7/tabotie-verdict-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://highs-detection-velvet-bare.trycloudflare.com/mcp"
+    }
+  ]
+}
